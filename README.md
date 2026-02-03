@@ -1,5 +1,8 @@
 # Copper Market Intelligence Assistant
 
+![Globalcoppermarketintelligenceassistant](https://github.com/user-attachments/assets/3a5733c0-ea96-414d-b6e3-2651794004e1)
+
+
 A complete end-to-end data science and AI project for commodities desk analytics, demonstrating professional-grade data engineering, financial engineering, machine learning, and visualization capabilities.
 
 ## 🎯 Project Overview
@@ -52,6 +55,29 @@ Rather than attempting to predict prices (which is unreliable), this system iden
 5. **USD Index**: Inverse correlation (strong dollar → lower commodity prices)
 6. **Stock Levels**: Physical supply constraints (not fully implemented in demo)
 
+## Dashboard Features
+
+### Tab 1: Market Regimes
+![marketregimes](https://github.com/user-attachments/assets/0035e72a-61e7-4210-9f85-eef79b3c68f0)
+- **Visualization**: Copper price chart with color-coded regime periods
+- **Date Range Selector**: Focus on specific time periods
+- **Regime Distribution**: Pie chart and statistics
+- **Interactive**: Hover for detailed information
+
+### Tab 2: Risk Signals
+![risksignals](https://github.com/user-attachments/assets/6d87bdbd-33da-446d-85af-19d4420d7371)
+- **Risk Timeline**: Track risk levels over time
+- **Current Status**: Latest risk assessment
+- **Historical Distribution**: Days spent in each risk level
+- **Recent Activity**: Last 10 days of risk levels
+
+### Tab 3: Scenario Analysis
+![marketscenarioanalysis](https://github.com/user-attachments/assets/a585fd24-20f4-45e1-8366-16d053b5c684)
+- **Interactive Simulation**: Adjust USD, volatility, and momentum
+- **Impact Assessment**: See projected regime shifts
+- **Action Recommendations**: Trading implications
+- **Sensitivity Analysis**: Key market drivers
+
 ## 🤖 How AI/ML is Used
 
 ### Unsupervised Learning for Regime Detection
@@ -102,7 +128,7 @@ copper_market_intelligence/
 └── README.md                  # This file
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -144,41 +170,14 @@ copper_market_intelligence/
    ```
 
 ### Launching the Dashboard
-
 4. **Start the Streamlit dashboard**:
    ```bash
    streamlit run app/dashboard.py
    ```
-
    The dashboard will open in your browser at `http://localhost:8501`
 
-## 📱 Dashboard Features
-
-### Tab 1: Market Regimes
-- **Visualization**: Copper price chart with color-coded regime periods
-- **Date Range Selector**: Focus on specific time periods
-- **Regime Distribution**: Pie chart and statistics
-- **Interactive**: Hover for detailed information
-
-### Tab 2: Risk Signals
-- **Risk Timeline**: Track risk levels over time
-- **Current Status**: Latest risk assessment
-- **Historical Distribution**: Days spent in each risk level
-- **Recent Activity**: Last 10 days of risk levels
-
-### Tab 3: Scenario Analysis
-- **Interactive Simulation**: Adjust USD, volatility, and momentum
-- **Impact Assessment**: See projected regime shifts
-- **Action Recommendations**: Trading implications
-- **Sensitivity Analysis**: Key market drivers
-
-## 📈 Data Sources
-
-- **Copper Futures (HG=F)**: COMEX copper futures from Yahoo Finance
-- **USD Index (DX-Y.NYB)**: US Dollar Index from Yahoo Finance
-- **Forward Curve**: Simulated from spot prices (in production, use actual futures contracts)
-
-## 🔧 Module Descriptions
+   
+## Module Descriptions
 
 ### `extract.py` - Data Engineering
 - Downloads market data using `yfinance`
@@ -219,7 +218,7 @@ copper_market_intelligence/
 - Professional trading desk aesthetic
 - Scenario analysis tools
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 ### Data Engineering
 - ETL pipeline design
@@ -253,58 +252,15 @@ copper_market_intelligence/
 - Professional UI/UX design
 - Real-time data updates
 
-## 🔮 Future Enhancements
 
-### Data
-- [ ] Integrate LME copper stock levels (physical supply data)
-- [ ] Add Chinese PMI and industrial production data
-- [ ] Include actual futures contracts for forward curve (not simulated)
-- [ ] Incorporate options data for implied volatility
-
-### Features
-- [ ] News sentiment analysis using NLP
-- [ ] Social media sentiment tracking
-- [ ] Correlation analysis with other commodities
-- [ ] Seasonality detection
-
-### ML/AI
-- [ ] Regime transition prediction (supervised learning)
-- [ ] Anomaly detection for unusual market behavior
-- [ ] Ensemble methods for more robust regimes
-- [ ] Feature importance analysis
-
-### Dashboard
-- [ ] Real-time data updates (WebSocket)
-- [ ] Email/SMS alerts for regime changes
-- [ ] Portfolio optimization tools
-- [ ] Backtesting framework
-- [ ] Export reports to PDF
-
-### Deployment
-- [ ] Docker containerization
-- [ ] Cloud deployment (AWS/GCP/Azure)
-- [ ] API endpoints for programmatic access
-- [ ] Automated daily pipeline execution
-
-## ⚠️ Disclaimer
-
-This project is for **educational and demonstration purposes only**. It is not financial advice and should not be used for actual trading decisions without proper due diligence, risk management, and professional consultation.
-
-Market conditions can change rapidly, and past patterns do not guarantee future results. Always conduct your own research and consult with qualified financial advisors before making investment decisions.
-
-## 📚 References
-
+## References
 - **Copper Market Fundamentals**: [LME Copper](https://www.lme.com/Metals/Non-ferrous/Copper)
 - **Technical Analysis**: Murphy, J. (1999). *Technical Analysis of the Financial Markets*
 - **Machine Learning**: Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning*
 - **Commodities Trading**: Till, H. (2006). *EDHEC Risk and Asset Management Research Centre*
 
-## 📧 Contact
-
+## Contact
 For questions, suggestions, or collaboration opportunities, please reach out or submit an issue.
-
----
 
 **Built with**: Python, DuckDB, scikit-learn, Streamlit, Plotly, yfinance
 
-**License**: MIT (for educational use)
